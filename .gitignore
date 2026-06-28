@@ -1,0 +1,18 @@
+# MATLAB / Octave
+*.asv
+*.m~
+*.mat
+*.mex*
+octave-workspace
+slprj/
+
+# Build / scratch output (committed figures in docs/figures are kept)
+*.eps
+*.tmp
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
