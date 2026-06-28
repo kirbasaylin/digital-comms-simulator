@@ -1,8 +1,8 @@
 # Digital Comms Simulator
 
-A complete digital radio link built from first principles in base MATLAB — **no Communications Toolbox, no DSP System Toolbox**. Gray-coded BPSK / QPSK / M-QAM, AWGN and flat-Rayleigh channels, root-raised-cosine pulse shaping, and a Monte-Carlo bit-error-rate engine whose every curve is checked against closed-form theory.
+A complete digital radio link built from first principles in base MATLAB, **no Communications Toolbox, no DSP System Toolbox**. Gray-coded BPSK / QPSK / M-QAM, AWGN and flat-Rayleigh channels, root-raised-cosine pulse shaping, and a Monte-Carlo bit-error-rate engine whose every curve is checked against closed-form theory.
 
-Every block — the Gray mapper, the RRC filter, the channels, even the Q-function — is implemented by hand so the whole signal path is visible and auditable. It runs unmodified in **MATLAB** and **GNU Octave**.
+Every block, the Gray mapper, the RRC filter, the channels, even the Q-function, is implemented by hand so the whole signal path is visible and auditable. It runs unmodified in **MATLAB** and **GNU Octave**.
 
 ![AWGN BER](docs/figures/ber_awgn.png)
 
